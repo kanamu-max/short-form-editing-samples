@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Check that captions match the video version.
+
+2
+00:00:04,000 --> 00:00:07,900
+ファイル名と形式を確認します。
+Check file names and formats.
+
+3
+00:00:08,000 --> 00:00:11,900
+納品前に両方を開きます。
+Open both files before delivery.

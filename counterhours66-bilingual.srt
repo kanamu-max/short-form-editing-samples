@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+窓口の営業時間をご確認ください。
+Check the counter opening hours.
+
+2
+00:00:04,000 --> 00:00:07,900
+受付時間内にお越しください。
+Visit during opening hours.
+
+3
+00:00:08,000 --> 00:00:11,900
+休業日は案内板をご確認ください。
+Check the sign for closure dates.

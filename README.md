@@ -409,3 +409,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 入館証の自主制作デモ [MP4](guestpass65.mp4) · [日英字幕](guestpass65-bilingual.srt)
 - 字幕形式の自主制作デモ [MP4](captionformat65.mp4) · [日英字幕](captionformat65-bilingual.srt) · [英語字幕](captionformat65-en.srt)
+
+## Counter hours and delivery checks / 窓口の営業時間・納品前の確認
+
+- 窓口の営業時間の自主制作デモ [MP4](counterhours66.mp4) · [日英字幕](counterhours66-bilingual.srt)
+- 納品前の確認の自主制作デモ [MP4](delivercheck66.mp4) · [日英字幕](delivercheck66-bilingual.srt) · [英語字幕](delivercheck66-en.srt)
