@@ -33,3 +33,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 編集手順の自主制作デモ [MP4](workflow.mp4) · [日英字幕](workflow-bilingual.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Souvenirs and wellness / お土産紹介・運動習慣
+
+- お土産紹介の自主制作デモ [MP4](souvenir.mp4) · [日英字幕](souvenir-bilingual.srt) · [英語字幕](souvenir-en.srt)
+- 運動習慣の自主制作デモ [MP4](wellness.mp4) · [日英字幕](wellness-bilingual.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
