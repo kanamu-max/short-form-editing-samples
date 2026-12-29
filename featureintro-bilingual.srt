@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+きょうは、作業場を訪ねました。
+Today we visited the workshop.
+
+2
+00:00:04,000 --> 00:00:07,900
+まず聞いたのは、道具の選び方。
+First, we asked how they choose their tools.
+
+3
+00:00:08,000 --> 00:00:11,900
+次に、使うところを見せてもらいます。
+Next, they show us how they use them.

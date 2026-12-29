@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+二つのプランは、使える時間が違います。
+The two plans differ in available hours.
+
+2
+00:00:04,000 --> 00:00:07,900
+予約できる人数も、確認しましょう。
+Check how many people you can book for.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、必要な条件に合う方を選びます。
+Then choose the plan that fits your needs.

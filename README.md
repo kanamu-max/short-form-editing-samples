@@ -257,3 +257,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - ギャラリー案内の自主制作デモ [MP4](gallery.mp4) · [日英字幕](gallery-bilingual.srt) · [英語字幕](gallery-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Feature intro and service comparison / 取材の導入・サービス比較
+
+- 取材の導入の自主制作デモ [MP4](featureintro.mp4) · [日英字幕](featureintro-bilingual.srt)
+- サービス比較の自主制作デモ [MP4](servicecompare.mp4) · [日英字幕](servicecompare-bilingual.srt) · [英語字幕](servicecompare-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
