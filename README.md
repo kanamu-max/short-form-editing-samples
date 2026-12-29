@@ -299,3 +299,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - ファイル納品の自主制作デモ [MP4](filespec.mp4) · [日英字幕](filespec-bilingual.srt) · [英語字幕](filespec-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Returns and lesson chapters / 返品受付・講座の章分け
+
+- 返品受付の自主制作デモ [MP4](returns.mp4) · [日英字幕](returns-bilingual.srt)
+- 講座の章分けの自主制作デモ [MP4](chapter.mp4) · [日英字幕](chapter-bilingual.srt) · [英語字幕](chapter-en.srt)

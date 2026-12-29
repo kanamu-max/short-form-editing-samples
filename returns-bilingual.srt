@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+返品票を用意します。
+Have your return form ready.
+
+2
+00:00:04,000 --> 00:00:07,900
+返品窓口に商品をお持ちください。
+Bring the item to the returns counter.
+
+3
+00:00:08,000 --> 00:00:11,900
+受付票を受け取って完了です。
+Collect your receipt to finish.

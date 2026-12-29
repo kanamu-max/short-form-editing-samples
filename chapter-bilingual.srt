@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+講座をテーマごとに区切ります。
+Divide the lesson by topic.
+
+2
+00:00:04,000 --> 00:00:07,900
+章タイトルは短くまとめます。
+Keep chapter titles short.
+
+3
+00:00:08,000 --> 00:00:11,900
+章の開始時刻を確認します。
+Check when each chapter starts.
