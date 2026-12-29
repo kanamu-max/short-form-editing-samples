@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+予約の時間を、入口で確認。
+Check your booking time at the entrance.
+
+2
+00:00:04,000 --> 00:00:07,900
+受付で、案内カードを受け取る。
+Pick up an information card at reception.
+
+3
+00:00:08,000 --> 00:00:11,900
+利用後は、カードを返却します。
+Return the card when you are done.

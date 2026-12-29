@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+この形にした理由は？
+Why did you choose this shape?
+
+2
+00:00:04,000 --> 00:00:07,900
+使う人が持ちやすいように。
+To make it easier to hold.
+
+3
+00:00:08,000 --> 00:00:11,900
+試作品を作って、何度か見直しました。
+I made a prototype and refined it several times.

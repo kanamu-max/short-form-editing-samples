@@ -117,3 +117,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 地域案内の自主制作デモ [MP4](district.mp4) · [日英字幕](district-bilingual.srt) · [英語字幕](district-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Access guide and maker interview / 利用案内・制作インタビュー
+
+- 利用案内の自主制作デモ [MP4](access.mp4) · [日英字幕](access-bilingual.srt)
+- 制作インタビューの自主制作デモ [MP4](maker.mp4) · [日英字幕](maker-bilingual.srt) · [英語字幕](maker-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
