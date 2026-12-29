@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+まず、設定を開く。
+Open the settings first.
+
+2
+00:00:04,000 --> 00:00:07,900
+表示したい項目だけ選ぶ。
+Select only the items you want to show.
+
+3
+00:00:08,000 --> 00:00:11,900
+保存して、元の画面で確認。
+Save, then check the original screen.

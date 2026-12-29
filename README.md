@@ -110,3 +110,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 施設案内の自主制作デモ [MP4](facility.mp4) · [日英字幕](facility-bilingual.srt) · [英語字幕](facility-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Controls and district guide / 操作説明・地域案内
+
+- 操作説明の自主制作デモ [MP4](controls.mp4) · [日英字幕](controls-bilingual.srt)
+- 地域案内の自主制作デモ [MP4](district.mp4) · [日英字幕](district-bilingual.srt) · [英語字幕](district-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

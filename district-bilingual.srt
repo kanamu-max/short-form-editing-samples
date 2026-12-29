@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+商店街の入口から歩き始める。
+Start at the entrance to the shopping street.
+
+2
+00:00:04,000 --> 00:00:07,900
+広場を抜けると、小さな店が並ぶ。
+Cross the square to find the small shops.
+
+3
+00:00:08,000 --> 00:00:11,900
+帰りは、駅へ続く通りへ。
+Take the street that leads back to the station.
