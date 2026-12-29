@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+列の最後尾へお進みください。
+Please join the end of the line.
+
+2
+00:00:04,000 --> 00:00:07,900
+順番が来たら窓口へ。
+Go to the counter when called.
+
+3
+00:00:08,000 --> 00:00:11,900
+お手続き後は右側の出口へ。
+Use the exit on the right when finished.

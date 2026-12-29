@@ -344,3 +344,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 荷物受け取りの自主制作デモ [MP4](pickupdesk52.mp4) · [日英字幕](pickupdesk52-bilingual.srt)
 - 字幕校正の自主制作デモ [MP4](captionproof52.mp4) · [日英字幕](captionproof52-bilingual.srt) · [英語字幕](captionproof52-en.srt)
+
+## Queue guidance and caption placement / 整列案内・字幕配置
+
+- 整列案内の自主制作デモ [MP4](queueguide53.mp4) · [日英字幕](queueguide53-bilingual.srt)
+- 字幕配置の自主制作デモ [MP4](captionlayout53.mp4) · [日英字幕](captionlayout53-bilingual.srt) · [英語字幕](captionlayout53-en.srt)
