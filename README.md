@@ -292,3 +292,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 操作トラブル対処の自主制作デモ [MP4](troubleshoot.mp4) · [日英字幕](troubleshoot-bilingual.srt) · [英語字幕](troubleshoot-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Order pickup and file delivery / 商品受け取り・ファイル納品
+
+- 商品受け取り案内の自主制作デモ [MP4](pickup.mp4) · [日英字幕](pickup-bilingual.srt)
+- ファイル納品の自主制作デモ [MP4](filespec.mp4) · [日英字幕](filespec-bilingual.srt) · [英語字幕](filespec-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

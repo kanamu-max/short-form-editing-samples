@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+ご注文番号をお手元に。
+Keep your order number handy.
+
+2
+00:00:04,000 --> 00:00:07,900
+番号が表示されたら受取口へ。
+Go to the counter when your number appears.
+
+3
+00:00:08,000 --> 00:00:11,900
+商品を受け取ったら内容をご確認ください。
+Check your items when you collect them.

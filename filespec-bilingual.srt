@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+提出前に、指定の形式を確認。
+Check the required format before submitting.
+
+2
+00:00:04,000 --> 00:00:07,900
+ファイル名に版番号を付けます。
+Include the version number in the file name.
+
+3
+00:00:08,000 --> 00:00:11,900
+送信したファイルを開いて最終確認。
+Open the submitted file for a final check.
