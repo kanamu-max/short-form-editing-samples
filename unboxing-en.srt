@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Open the box and lay out the contents.
+
+2
+00:00:04,000 --> 00:00:07,900
+Check the main item and each accessory.
+
+3
+00:00:08,000 --> 00:00:11,900
+Read the instructions before first use.

@@ -236,3 +236,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 予約案内の自主制作デモ [MP4](booking.mp4) · [日英字幕](booking-bilingual.srt) · [英語字幕](booking-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Facility tour and unboxing / 施設ツアー・商品開封
+
+- 施設ツアーの自主制作デモ [MP4](facilitytour.mp4) · [日英字幕](facilitytour-bilingual.srt)
+- 商品開封の自主制作デモ [MP4](unboxing.mp4) · [日英字幕](unboxing-bilingual.srt) · [英語字幕](unboxing-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

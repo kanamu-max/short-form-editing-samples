@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+入口で、今日の案内を確認。
+Check today’s information at the entrance.
+
+2
+00:00:04,000 --> 00:00:07,900
+奥には、自由に使える作業台。
+There is a shared workbench at the back.
+
+3
+00:00:08,000 --> 00:00:11,900
+退出時に、貸出品を返します。
+Return any borrowed items before you leave.

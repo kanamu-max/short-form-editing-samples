@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+外箱を開けて、中身を並べる。
+Open the box and lay out the contents.
+
+2
+00:00:04,000 --> 00:00:07,900
+本体と付属品を、一つずつ確認。
+Check the main item and each accessory.
+
+3
+00:00:08,000 --> 00:00:11,900
+使い始める前に、説明書を読む。
+Read the instructions before first use.
