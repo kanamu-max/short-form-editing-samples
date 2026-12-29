@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+貸出カードを用意します。
+Have your library card ready.
+
+2
+00:00:04,000 --> 00:00:07,900
+本を貸出カウンターへ。
+Take your books to the checkout desk.
+
+3
+00:00:08,000 --> 00:00:11,900
+返却予定日を確認します。
+Check the due date.

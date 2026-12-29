@@ -304,3 +304,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 返品受付の自主制作デモ [MP4](returns.mp4) · [日英字幕](returns-bilingual.srt)
 - 講座の章分けの自主制作デモ [MP4](chapter.mp4) · [日英字幕](chapter-bilingual.srt) · [英語字幕](chapter-en.srt)
+
+## Library checkout and draft review / 図書の貸出・初稿確認
+
+- 図書の貸出の自主制作デモ [MP4](library.mp4) · [日英字幕](library-bilingual.srt)
+- 初稿確認の自主制作デモ [MP4](review.mp4) · [日英字幕](review-bilingual.srt) · [英語字幕](review-en.srt)
