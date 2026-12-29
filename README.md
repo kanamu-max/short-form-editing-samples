@@ -82,3 +82,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 製品の使い方の自主制作デモ [MP4](howto.mp4) · [日英字幕](howto-bilingual.srt) · [英語字幕](howto-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Interview teaser and visitor guide / インタビュー予告・観光案内
+
+- インタビュー予告の自主制作デモ [MP4](teaser.mp4) · [日英字幕](teaser-bilingual.srt)
+- 観光案内の自主制作デモ [MP4](visitor.mp4) · [日英字幕](visitor-bilingual.srt) · [英語字幕](visitor-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

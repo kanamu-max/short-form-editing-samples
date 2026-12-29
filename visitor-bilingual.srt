@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+駅前から、案内標識に沿って歩く。
+Follow the signs from the station.
+
+2
+00:00:04,000 --> 00:00:07,900
+広場で休んでから、展示へ。
+Take a break in the square before the exhibit.
+
+3
+00:00:08,000 --> 00:00:11,900
+帰りの時間も、先に確認しておこう。
+Check the return timetable before you go.
