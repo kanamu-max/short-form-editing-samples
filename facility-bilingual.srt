@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付の先に、共有スペースがあります。
+The shared space is just past reception.
+
+2
+00:00:04,000 --> 00:00:07,900
+奥の席は、作業に集中したい方へ。
+The seats at the back are for focused work.
+
+3
+00:00:08,000 --> 00:00:11,900
+帰る前に、次回の利用方法を確認。
+Before you leave, check how to book again.

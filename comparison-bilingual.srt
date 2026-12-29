@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+二つの製品を同じ角度で見る。
+View both products from the same angle.
+
+2
+00:00:04,000 --> 00:00:07,900
+次に、使う場面を一つずつ比べる。
+Compare one use case at a time.
+
+3
+00:00:08,000 --> 00:00:11,900
+必要な機能から、選び方を決める。
+Choose based on the features you need.

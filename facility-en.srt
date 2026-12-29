@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+The shared space is just past reception.
+
+2
+00:00:04,000 --> 00:00:07,900
+The seats at the back are for focused work.
+
+3
+00:00:08,000 --> 00:00:11,900
+Before you leave, check how to book again.

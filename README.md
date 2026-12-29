@@ -103,3 +103,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - ビフォーアフターの自主制作デモ [MP4](beforeafter.mp4) · [日英字幕](beforeafter-bilingual.srt) · [英語字幕](beforeafter-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Product comparison and facility guide / 製品比較・施設案内
+
+- 製品比較の自主制作デモ [MP4](comparison.mp4) · [日英字幕](comparison-bilingual.srt)
+- 施設案内の自主制作デモ [MP4](facility.mp4) · [日英字幕](facility-bilingual.srt) · [英語字幕](facility-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
