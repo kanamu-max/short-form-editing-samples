@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+字幕を読む時間、足りていますか？
+Do viewers have time to read?
+
+2
+00:00:04,000 --> 00:00:07,900
+一文を、意味の切れ目で分けます。
+Split captions at a natural pause.
+
+3
+00:00:08,000 --> 00:00:11,900
+音を消して最後まで読めるか確認。
+Mute the clip and read it through.

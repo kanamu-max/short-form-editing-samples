@@ -1,0 +1,14 @@
+﻿# Short-form editing samples / 縦型動画・日英字幕の制作見本
+
+すべて自主制作です。各動画は自作の横長4カットから導入を外し、残り3カットを中央基準で縦型に切り出した12秒の無音デモです。
+
+| 題材 | 動画 | 字幕 |
+|---|---|---|
+| 旅行・朝市 | [MP4](travel.mp4) | [日英](travel-bilingual.srt) · [英語](travel-en.srt) |
+| 字幕の読みやすさ | [MP4](tutorial.mp4) | [日英](tutorial-bilingual.srt) |
+| 旅のインタビュー | [MP4](interview.mp4) | [日英](interview-bilingual.srt) · [日本語](interview-ja.srt) |
+
+These silent, self-produced demos show three ways to reframe horizontal source material for vertical viewing. Each edit runs 12 seconds. The subtitles are also available as separate SRT files.
+
+[Services and rates / サービスと料金](https://gist.github.com/kanamu-max/48e37b3e4e1dba98cf1ff5313f13e576)
+
