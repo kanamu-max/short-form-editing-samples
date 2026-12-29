@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+原稿と字幕を照合します。
+Compare the script with the captions.
+
+2
+00:00:04,000 --> 00:00:07,900
+数字と単位を確認します。
+Check numbers and units.
+
+3
+00:00:08,000 --> 00:00:11,900
+読み切れる表示時間に調整します。
+Leave enough time to read each caption.

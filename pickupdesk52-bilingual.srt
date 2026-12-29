@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受け取り番号をご用意ください。
+Have your pickup number ready.
+
+2
+00:00:04,000 --> 00:00:07,900
+カウンターで番号をお伝えください。
+Give the number at the counter.
+
+3
+00:00:08,000 --> 00:00:11,900
+受け取った荷物をご確認ください。
+Check your parcel when you receive it.

@@ -339,3 +339,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 商品交換の自主制作デモ [MP4](exchange51.mp4) · [日英字幕](exchange51-bilingual.srt)
 - 話者名表示の自主制作デモ [MP4](speakerid51.mp4) · [日英字幕](speakerid51-bilingual.srt) · [英語字幕](speakerid51-en.srt)
+
+## Parcel pickup and caption proofreading / 荷物受け取り・字幕校正
+
+- 荷物受け取りの自主制作デモ [MP4](pickupdesk52.mp4) · [日英字幕](pickupdesk52-bilingual.srt)
+- 字幕校正の自主制作デモ [MP4](captionproof52.mp4) · [日英字幕](captionproof52-bilingual.srt) · [英語字幕](captionproof52-en.srt)
