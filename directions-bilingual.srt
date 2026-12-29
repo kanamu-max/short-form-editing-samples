@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+駅の東口から、広場へ出ます。
+Leave the station through the east exit.
+
+2
+00:00:04,000 --> 00:00:07,900
+案内板の先で、左へ曲がります。
+Turn left just after the sign.
+
+3
+00:00:08,000 --> 00:00:11,900
+入口では、予約名をお伝えください。
+Give your booking name at the entrance.
