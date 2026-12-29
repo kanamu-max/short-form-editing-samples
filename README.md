@@ -145,3 +145,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 手順解説の自主制作デモ [MP4](steps.mp4) · [日英字幕](steps-bilingual.srt) · [英語字幕](steps-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Itinerary and product review / 旅程案内・製品レビュー
+
+- 旅程案内の自主制作デモ [MP4](itinerary.mp4) · [日英字幕](itinerary-bilingual.srt)
+- 製品レビューの自主制作デモ [MP4](review.mp4) · [日英字幕](review-bilingual.srt) · [英語字幕](review-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

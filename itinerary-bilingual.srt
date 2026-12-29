@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+朝は、駅前から市場へ。
+Start at the station and head to the market.
+
+2
+00:00:04,000 --> 00:00:07,900
+午後は、川沿いを歩いて展示館へ。
+In the afternoon, follow the river to the gallery.
+
+3
+00:00:08,000 --> 00:00:11,900
+帰りの列車は、出発前に確認。
+Check your return train before setting out.
