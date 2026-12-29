@@ -47,3 +47,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - セミナーの自主制作デモ [MP4](seminar.mp4) · [日英字幕](seminar-bilingual.srt) · [英語字幕](seminar-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Product demo and conversation / 商品デモ・対談
+
+- 商品の使い方を紹介する自主制作デモ [MP4](gadget.mp4) · [日英字幕](gadget-bilingual.srt)
+- 対談を題材にした自主制作デモ [MP4](conversation.mp4) · [日英字幕](conversation-bilingual.srt) · [英語字幕](conversation-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
