@@ -187,3 +187,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 観光コースの自主制作デモ [MP4](tourroute.mp4) · [日英字幕](tourroute-bilingual.srt) · [英語字幕](tourroute-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Product showcase and community event / 商品紹介・地域イベント
+
+- 商品紹介の自主制作デモ [MP4](showcase.mp4) · [日英字幕](showcase-bilingual.srt)
+- 地域イベントの自主制作デモ [MP4](community.mp4) · [日英字幕](community-bilingual.srt) · [英語字幕](community-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

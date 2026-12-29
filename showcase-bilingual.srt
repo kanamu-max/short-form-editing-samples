@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+店頭で、大きさを確かめる。
+Check the size in the shop.
+
+2
+00:00:04,000 --> 00:00:07,900
+使う場所に置いたところを見せる。
+Show it in the space where it will be used.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、色の違いを比べる。
+Finish by comparing the colors.
