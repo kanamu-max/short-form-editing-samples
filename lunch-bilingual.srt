@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+入口で、今日のメニューを見る。
+Check the daily menu at the entrance.
+
+2
+00:00:04,000 --> 00:00:07,900
+席に着いたら、料理の見どころを一つ。
+At the table, highlight one dish.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、営業時間を確認。
+Finish by checking the opening hours.

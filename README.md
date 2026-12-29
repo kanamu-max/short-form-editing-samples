@@ -96,3 +96,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - FAQの自主制作デモ [MP4](faq.mp4) · [日英字幕](faq-bilingual.srt) · [英語字幕](faq-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Lunch and before-and-after / ランチ紹介・ビフォーアフター
+
+- ランチ紹介の自主制作デモ [MP4](lunch.mp4) · [日英字幕](lunch-bilingual.srt)
+- ビフォーアフターの自主制作デモ [MP4](beforeafter.mp4) · [日英字幕](beforeafter-bilingual.srt) · [英語字幕](beforeafter-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
