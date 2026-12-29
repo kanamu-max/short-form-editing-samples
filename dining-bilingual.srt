@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+席に着く前に、今日のメニューを。
+Check today’s menu before taking a seat.
+
+2
+00:00:04,000 --> 00:00:07,900
+料理が来たら、特徴を一つ紹介。
+When the food arrives, highlight one detail.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、予約方法を確認。
+Finish by showing how to book.

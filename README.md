@@ -159,3 +159,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 研修の自主制作デモ [MP4](training.mp4) · [日英字幕](training-bilingual.srt) · [英語字幕](training-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Online course and dining / オンライン講座・飲食店
+
+- オンライン講座の自主制作デモ [MP4](course.mp4) · [日英字幕](course-bilingual.srt)
+- 飲食店の自主制作デモ [MP4](dining.mp4) · [日英字幕](dining-bilingual.srt) · [英語字幕](dining-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

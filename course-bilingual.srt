@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+講座は、短い実演から始まります。
+The course starts with a short demo.
+
+2
+00:00:04,000 --> 00:00:07,900
+動画を止めて、同じ操作を試します。
+Pause the video and try the same step.
+
+3
+00:00:08,000 --> 00:00:11,900
+次に進む前に、結果を見比べます。
+Compare the results before moving on.
