@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+入社前に、何が気になりましたか？
+What did you wonder about before joining?
+
+2
+00:00:04,000 --> 00:00:07,900
+最初の一週間の過ごし方です。
+What the first week would be like.
+
+3
+00:00:08,000 --> 00:00:11,900
+先輩と一緒に、一つずつ覚えました。
+I learned one step at a time with a teammate.

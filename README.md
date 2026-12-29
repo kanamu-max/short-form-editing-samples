@@ -173,3 +173,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 工房紹介の自主制作デモ [MP4](studio.mp4) · [日英字幕](studio-bilingual.srt) · [英語字幕](studio-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Hiring interview and assembly / 採用インタビュー・製品組立
+
+- 採用インタビューの自主制作デモ [MP4](hiring.mp4) · [日英字幕](hiring-bilingual.srt)
+- 製品組立の自主制作デモ [MP4](assembly.mp4) · [日英字幕](assembly-bilingual.srt) · [英語字幕](assembly-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

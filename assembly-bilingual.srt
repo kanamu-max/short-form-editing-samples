@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+部品を、使う順番に並べる。
+Lay out the parts in the order you need them.
+
+2
+00:00:04,000 --> 00:00:07,900
+印が合う位置で、二つをつなぐ。
+Line up the marks and connect the pieces.
+
+3
+00:00:08,000 --> 00:00:11,900
+組み終えたら、動きを確かめる。
+When assembled, check that it moves freely.
