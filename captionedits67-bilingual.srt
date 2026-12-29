@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Review typos and inconsistent spellings.
+
+2
+00:00:04,000 --> 00:00:07,900
+固有名詞は支給資料と照合します。
+Check names against the reference material.
+
+3
+00:00:08,000 --> 00:00:11,900
+修正後の字幕を書き出します。
+Export the corrected captions.

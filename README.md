@@ -414,3 +414,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 窓口の営業時間の自主制作デモ [MP4](counterhours66.mp4) · [日英字幕](counterhours66-bilingual.srt)
 - 納品前の確認の自主制作デモ [MP4](delivercheck66.mp4) · [日英字幕](delivercheck66-bilingual.srt) · [英語字幕](delivercheck66-en.srt)
+
+## Pickup window and caption corrections / 受け取り時間帯・字幕の修正
+
+- 受け取り時間帯の自主制作デモ [MP4](pickupwindow67.mp4) · [日英字幕](pickupwindow67-bilingual.srt)
+- 字幕の修正の自主制作デモ [MP4](captionedits67.mp4) · [日英字幕](captionedits67-bilingual.srt) · [英語字幕](captionedits67-en.srt)

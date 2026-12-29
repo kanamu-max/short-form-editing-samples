@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受け取り時間帯をご確認ください。
+Check your pickup time slot.
+
+2
+00:00:04,000 --> 00:00:07,900
+指定時刻に受取窓口へお越しください。
+Visit the pickup desk at the assigned time.
+
+3
+00:00:08,000 --> 00:00:11,900
+変更は受付へお問い合わせください。
+Contact reception to change your time.
