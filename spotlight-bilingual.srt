@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+駅から坂道を上ると、展望台へ。
+Walk uphill from the station to the lookout.
+
+2
+00:00:04,000 --> 00:00:07,900
+広場では、街並みを見渡せます。
+The square gives you a view across town.
+
+3
+00:00:08,000 --> 00:00:11,900
+帰り道は、日が落ちる前に。
+Head back before the sun goes down.

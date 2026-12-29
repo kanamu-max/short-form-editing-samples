@@ -215,3 +215,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 商品仕様の自主制作デモ [MP4](specs.mp4) · [日英字幕](specs-bilingual.srt) · [英語字幕](specs-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Tourist spotlight and onboarding / 観光スポット・社内オンボーディング
+
+- 観光スポットの自主制作デモ [MP4](spotlight.mp4) · [日英字幕](spotlight-bilingual.srt)
+- 社内オンボーディングの自主制作デモ [MP4](firstday.mp4) · [日英字幕](firstday-bilingual.srt) · [英語字幕](firstday-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
