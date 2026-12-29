@@ -138,3 +138,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - イベント振り返りの自主制作デモ [MP4](recap.mp4) · [日英字幕](recap-bilingual.srt) · [英語字幕](recap-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Exhibit highlights and step-by-step / 展示の見どころ・手順解説
+
+- 展示の見どころの自主制作デモ [MP4](highlights.mp4) · [日英字幕](highlights-bilingual.srt)
+- 手順解説の自主制作デモ [MP4](steps.mp4) · [日英字幕](steps-bilingual.srt) · [英語字幕](steps-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

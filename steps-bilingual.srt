@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+必要な道具を、先に手元へ。
+Gather the tools you need before starting.
+
+2
+00:00:04,000 --> 00:00:07,900
+見本と同じ順番で一つずつ進める。
+Follow the example one step at a time.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、仕上がりを見本と比べる。
+Compare your result with the example.
