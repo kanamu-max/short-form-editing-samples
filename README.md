@@ -229,3 +229,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 業務引き継ぎの自主制作デモ [MP4](handover.mp4) · [日英字幕](handover-bilingual.srt) · [英語字幕](handover-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Exhibit interview and booking guide / 展示インタビュー・予約案内
+
+- 展示インタビューの自主制作デモ [MP4](exhibitqa.mp4) · [日英字幕](exhibitqa-bilingual.srt)
+- 予約案内の自主制作デモ [MP4](booking.mp4) · [日英字幕](booking-bilingual.srt) · [英語字幕](booking-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

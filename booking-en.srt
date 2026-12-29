@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Start by choosing an available date.
+
+2
+00:00:04,000 --> 00:00:07,900
+Enter the number of guests and check the details.
+
+3
+00:00:08,000 --> 00:00:11,900
+Your booking will appear on the confirmation screen.
