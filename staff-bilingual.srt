@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+開店前に、今日の担当を確認。
+Before opening, we check who is doing what.
+
+2
+00:00:04,000 --> 00:00:07,900
+商品と売り場の準備をします。
+We get the products and displays ready.
+
+3
+00:00:08,000 --> 00:00:11,900
+迷ったら、近くのスタッフへ。
+If you need help, ask a team member.

@@ -285,3 +285,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 催事案内の自主制作デモ [MP4](eventguide.mp4) · [日英字幕](eventguide-bilingual.srt) · [英語字幕](eventguide-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Staff introductions and troubleshooting / 店舗スタッフ紹介・操作トラブル対処
+
+- 店舗スタッフ紹介の自主制作デモ [MP4](staff.mp4) · [日英字幕](staff-bilingual.srt)
+- 操作トラブル対処の自主制作デモ [MP4](troubleshoot.mp4) · [日英字幕](troubleshoot-bilingual.srt) · [英語字幕](troubleshoot-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

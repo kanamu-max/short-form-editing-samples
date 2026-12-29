@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+画面が止まったら、まず下書きを保存。
+If the screen freezes, save your draft first.
+
+2
+00:00:04,000 --> 00:00:07,900
+画面を開き直し、同じ操作を試します。
+Reopen the screen and try the same step again.
+
+3
+00:00:08,000 --> 00:00:11,900
+直らなければ、表示された文を控えます。
+If it still fails, note the message on screen.
