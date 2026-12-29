@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Where do I find frequently asked questions?
+
+2
+00:00:04,000 --> 00:00:07,900
+Start by picking the topic you need.
+
+3
+00:00:08,000 --> 00:00:11,900
+If you still need help, contact support.

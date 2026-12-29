@@ -89,3 +89,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 観光案内の自主制作デモ [MP4](visitor.mp4) · [日英字幕](visitor-bilingual.srt) · [英語字幕](visitor-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Making process and FAQ / 製作工程・FAQ
+
+- 製作工程の自主制作デモ [MP4](making.mp4) · [日英字幕](making-bilingual.srt)
+- FAQの自主制作デモ [MP4](faq.mp4) · [日英字幕](faq-bilingual.srt) · [英語字幕](faq-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

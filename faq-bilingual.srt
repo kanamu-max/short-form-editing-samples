@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+よくある質問は、どこから見る？
+Where do I find frequently asked questions?
+
+2
+00:00:04,000 --> 00:00:07,900
+最初に、探したい項目を選ぶ。
+Start by picking the topic you need.
+
+3
+00:00:08,000 --> 00:00:11,900
+答えが見つからなければ、問い合わせへ。
+If you still need help, contact support.
