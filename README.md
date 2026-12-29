@@ -349,3 +349,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 整列案内の自主制作デモ [MP4](queueguide53.mp4) · [日英字幕](queueguide53-bilingual.srt)
 - 字幕配置の自主制作デモ [MP4](captionlayout53.mp4) · [日英字幕](captionlayout53-bilingual.srt) · [英語字幕](captionlayout53-en.srt)
+
+## Venue exit and export review / 退場案内・書き出し確認
+
+- 退場案内の自主制作デモ [MP4](venueexit54.mp4) · [日英字幕](venueexit54-bilingual.srt)
+- 書き出し確認の自主制作デモ [MP4](reviewexport54.mp4) · [日英字幕](reviewexport54-bilingual.srt) · [英語字幕](reviewexport54-en.srt)

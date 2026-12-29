@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+書き出した動画を最初から再生します。
+Play the export from the beginning.
+
+2
+00:00:04,000 --> 00:00:07,900
+字幕の切り替わりを確認します。
+Check each caption transition.
+
+3
+00:00:08,000 --> 00:00:11,900
+提出する版を確認します。
+Confirm which version to deliver.

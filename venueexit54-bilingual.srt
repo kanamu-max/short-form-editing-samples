@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+終了後は出口の案内をご確認ください。
+Check the exit signs after the event.
+
+2
+00:00:04,000 --> 00:00:07,900
+出口付近では立ち止まらずお進みください。
+Keep moving near the exit.
+
+3
+00:00:08,000 --> 00:00:11,900
+お忘れ物は受付にお問い合わせください。
+Ask reception about lost items.
