@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+最初に、相談された課題を確認。
+Start with the problem we were asked to solve.
+
+2
+00:00:04,000 --> 00:00:07,900
+試作品を見ながら、使い方を調整。
+Test the prototype and adjust how it works.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、完成した形を比べます。
+Finish by comparing the completed version.

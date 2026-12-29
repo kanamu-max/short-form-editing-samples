@@ -271,3 +271,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 商品のお手入れの自主制作デモ [MP4](care.mp4) · [日英字幕](care-bilingual.srt) · [英語字幕](care-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Project case and pre-visit guide / 制作事例・来場前案内
+
+- 制作事例の自主制作デモ [MP4](projectcase.mp4) · [日英字幕](projectcase-bilingual.srt)
+- 来場前案内の自主制作デモ [MP4](previsit.mp4) · [日英字幕](previsit-bilingual.srt) · [英語字幕](previsit-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+出かける前に、開館日を確認。
+Check the opening days before you leave.
+
+2
+00:00:04,000 --> 00:00:07,900
+受付に必要なものを用意します。
+Bring what you need for check-in.
+
+3
+00:00:08,000 --> 00:00:11,900
+到着したら、案内図から見ていきます。
+When you arrive, start with the map.
