@@ -54,3 +54,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 対談を題材にした自主制作デモ [MP4](conversation.mp4) · [日英字幕](conversation-bilingual.srt) · [英語字幕](conversation-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Evening walk and lesson / 夕方の街歩き・講座
+
+- 夕方の街歩きの自主制作デモ [MP4](walk.mp4) · [日英字幕](walk-bilingual.srt) · [英語字幕](walk-en.srt)
+- 講座の自主制作デモ [MP4](lesson.mp4) · [日英字幕](lesson-bilingual.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

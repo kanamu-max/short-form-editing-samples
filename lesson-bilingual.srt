@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+まず、見本で流れを確認。
+Watch the example first.
+
+2
+00:00:04,000 --> 00:00:07,900
+次に、一つずつ同じ手順を試す。
+Then try each step yourself.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、できた部分を振り返る。
+Finish by reviewing what worked.

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Take a riverside walk at dusk.
+
+2
+00:00:04,000 --> 00:00:07,900
+Pause under the bridge and listen to the city.
+
+3
+00:00:08,000 --> 00:00:11,900
+After dark, follow the lit streets.
