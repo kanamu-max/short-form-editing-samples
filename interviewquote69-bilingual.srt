@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Choose a quote from the interview.
+
+2
+00:00:04,000 --> 00:00:07,900
+質問と前後の意味を確認します。
+Check the question and surrounding context.
+
+3
+00:00:08,000 --> 00:00:11,900
+短尺版でも文意が通るか確認します。
+Check that the short clip makes sense on its own.

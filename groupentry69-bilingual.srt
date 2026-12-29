@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+団体の代表者が受付へお越しください。
+The group leader should check in at reception.
+
+2
+00:00:04,000 --> 00:00:07,900
+人数と予約名をお伝えください。
+Give your group size and booking name.
+
+3
+00:00:08,000 --> 00:00:11,900
+案内があるまで集合場所でお待ちください。
+Wait at the meeting point until called.

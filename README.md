@@ -424,3 +424,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 予約変更の自主制作デモ [MP4](reservechange68.mp4) · [日英字幕](reservechange68-bilingual.srt)
 - 字幕の視認性の自主制作デモ [MP4](captioncontrast68.mp4) · [日英字幕](captioncontrast68-bilingual.srt) · [英語字幕](captioncontrast68-en.srt)
+
+## Group entry and interview quotes / 団体入場・対談の引用
+
+- 団体入場の自主制作デモ [MP4](groupentry69.mp4) · [日英字幕](groupentry69-bilingual.srt)
+- 対談の引用の自主制作デモ [MP4](interviewquote69.mp4) · [日英字幕](interviewquote69-bilingual.srt) · [英語字幕](interviewquote69-en.srt)
