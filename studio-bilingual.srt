@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+工房では、最初に素材を選びます。
+In the workshop, we choose the materials first.
+
+2
+00:00:04,000 --> 00:00:07,900
+手元で形を整え、細部を仕上げます。
+We shape each piece and finish the details.
+
+3
+00:00:08,000 --> 00:00:11,900
+完成したら、使い心地を確かめます。
+Once it is finished, we test how it feels to use.

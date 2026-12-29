@@ -166,3 +166,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 飲食店の自主制作デモ [MP4](dining.mp4) · [日英字幕](dining-bilingual.srt) · [英語字幕](dining-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Testimonial and workshop tour / 顧客の声・工房紹介
+
+- 顧客の声の自主制作デモ [MP4](testimonial.mp4) · [日英字幕](testimonial-bilingual.srt)
+- 工房紹介の自主制作デモ [MP4](studio.mp4) · [日英字幕](studio-bilingual.srt) · [英語字幕](studio-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
