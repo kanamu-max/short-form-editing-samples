@@ -26,3 +26,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 展示紹介の自主制作デモ [MP4](museum.mp4) · [日英字幕](museum-bilingual.srt) · [英語字幕](museum-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Cafe and editing workflow / カフェ紹介・編集手順
+
+- カフェ紹介の自主制作デモ [MP4](cafe.mp4) · [日英字幕](cafe-bilingual.srt) · [英語字幕](cafe-en.srt)
+- 編集手順の自主制作デモ [MP4](workflow.mp4) · [日英字幕](workflow-bilingual.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

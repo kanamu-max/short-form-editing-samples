@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+まず、素材の名前をそろえる。
+Start by naming the source files consistently.
+
+2
+00:00:04,000 --> 00:00:07,900
+使う順番に並べて、必要な場面を選ぶ。
+Order the clips and choose the moments you need.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に書き出した動画を通して見る。
+Watch the exported video from start to finish.
