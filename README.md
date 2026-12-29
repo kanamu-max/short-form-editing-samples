@@ -152,3 +152,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 製品レビューの自主制作デモ [MP4](review.mp4) · [日英字幕](review-bilingual.srt) · [英語字幕](review-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Local shop and training / 街の店舗紹介・研修
+
+- 街の店舗紹介の自主制作デモ [MP4](localshop.mp4) · [日英字幕](localshop-bilingual.srt)
+- 研修の自主制作デモ [MP4](training.mp4) · [日英字幕](training-bilingual.srt) · [英語字幕](training-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

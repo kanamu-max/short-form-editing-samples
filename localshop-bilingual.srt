@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+通りの角に、小さな店があります。
+There is a small shop on the corner.
+
+2
+00:00:04,000 --> 00:00:07,900
+入口の棚に、今日のおすすめ。
+Look for today’s picks on the entrance shelf.
+
+3
+00:00:08,000 --> 00:00:11,900
+帰りに、次の営業日を確認。
+Check the next opening day before you leave.

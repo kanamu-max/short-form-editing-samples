@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+最初に、作業の目的を確認。
+Start by checking the goal of the task.
+
+2
+00:00:04,000 --> 00:00:07,900
+二人一組で、見本を一度試す。
+Pair up and try the example once.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、困った点を共有する。
+Finish by sharing what was difficult.
