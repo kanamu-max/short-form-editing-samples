@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Check contrast between captions and background.
+
+2
+00:00:04,000 --> 00:00:07,900
+Adjust placement for bright scenes.
+
+3
+00:00:08,000 --> 00:00:11,900
+Check legibility in the exported video.

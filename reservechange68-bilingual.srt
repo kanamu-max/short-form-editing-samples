@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+変更したい予約を確認します。
+Find the booking you want to change.
+
+2
+00:00:04,000 --> 00:00:07,900
+新しい日時を受付にお伝えください。
+Tell reception your new preferred time.
+
+3
+00:00:08,000 --> 00:00:11,900
+変更後の日時をご確認ください。
+Check the updated date and time.

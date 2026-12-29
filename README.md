@@ -419,3 +419,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 受け取り時間帯の自主制作デモ [MP4](pickupwindow67.mp4) · [日英字幕](pickupwindow67-bilingual.srt)
 - 字幕の修正の自主制作デモ [MP4](captionedits67.mp4) · [日英字幕](captionedits67-bilingual.srt) · [英語字幕](captionedits67-en.srt)
+
+## Booking changes and caption contrast / 予約変更・字幕の視認性
+
+- 予約変更の自主制作デモ [MP4](reservechange68.mp4) · [日英字幕](reservechange68-bilingual.srt)
+- 字幕の視認性の自主制作デモ [MP4](captioncontrast68.mp4) · [日英字幕](captioncontrast68-bilingual.srt) · [英語字幕](captioncontrast68-en.srt)
