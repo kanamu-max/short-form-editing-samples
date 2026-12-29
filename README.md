@@ -264,3 +264,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - サービス比較の自主制作デモ [MP4](servicecompare.mp4) · [日英字幕](servicecompare-bilingual.srt) · [英語字幕](servicecompare-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Facility FAQ and product care / 施設利用FAQ・商品のお手入れ
+
+- 施設利用FAQの自主制作デモ [MP4](visitfaq.mp4) · [日英字幕](visitfaq-bilingual.srt)
+- 商品のお手入れの自主制作デモ [MP4](care.mp4) · [日英字幕](care-bilingual.srt) · [英語字幕](care-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

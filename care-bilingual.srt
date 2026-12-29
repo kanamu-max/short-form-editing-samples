@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+使い終えたら、説明書を確認。
+Check the manual after use.
+
+2
+00:00:04,000 --> 00:00:07,900
+指定の方法で、表面を整えます。
+Clean the surface as directed.
+
+3
+00:00:08,000 --> 00:00:11,900
+乾いてから、所定の場所へ戻します。
+Put it back in its place once it is dry.
