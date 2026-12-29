@@ -324,3 +324,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 館内案内の自主制作デモ [MP4](museumguide48.mp4) · [日英字幕](museumguide48-bilingual.srt)
 - 字幕同期の自主制作デモ [MP4](captionsync48.mp4) · [日英字幕](captionsync48-bilingual.srt) · [英語字幕](captionsync48-en.srt)
+
+## Workshop and name checks / 体験教室・固有名詞の表記確認
+
+- 体験教室の自主制作デモ [MP4](workshop49.mp4) · [日英字幕](workshop49-bilingual.srt)
+- 固有名詞の表記確認の自主制作デモ [MP4](namecheck49.mp4) · [日英字幕](namecheck49-bilingual.srt) · [英語字幕](namecheck49-en.srt)

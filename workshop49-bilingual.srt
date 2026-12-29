@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付で材料を受け取ります。
+Pick up your materials at check-in.
+
+2
+00:00:04,000 --> 00:00:07,900
+説明を聞いてから作業を始めます。
+Listen to the instructions before you begin.
+
+3
+00:00:08,000 --> 00:00:11,900
+完成品は持ち帰れます。
+You can take your finished piece home.

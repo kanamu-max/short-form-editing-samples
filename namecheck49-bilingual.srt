@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+人名は資料の表記を使います。
+Use the spelling in the reference material.
+
+2
+00:00:04,000 --> 00:00:07,900
+略称は初出で説明します。
+Define abbreviations on first use.
+
+3
+00:00:08,000 --> 00:00:11,900
+不明な表記は確認欄へ。
+Flag uncertain spellings for review.
