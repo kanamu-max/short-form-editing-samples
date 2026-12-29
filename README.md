@@ -40,3 +40,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 運動習慣の自主制作デモ [MP4](wellness.mp4) · [日英字幕](wellness-bilingual.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Property and seminar / 物件紹介・セミナー
+
+- 物件紹介の自主制作デモ [MP4](property.mp4) · [日英字幕](property-bilingual.srt)
+- セミナーの自主制作デモ [MP4](seminar.mp4) · [日英字幕](seminar-bilingual.srt) · [英語字幕](seminar-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

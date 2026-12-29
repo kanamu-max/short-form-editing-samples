@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+まず、今日のテーマを確認。
+Start with the topic for today.
+
+2
+00:00:04,000 --> 00:00:07,900
+事例は一つずつ、要点から。
+Take each example one point at a time.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、試す手順を振り返る。
+Finish by reviewing the steps to try.
