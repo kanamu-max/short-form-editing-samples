@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+人名は、原稿と照合する。
+Check names against the script.
+
+2
+00:00:04,000 --> 00:00:07,900
+長い一文は、意味で区切る。
+Break long sentences into natural phrases.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、発話と表示を見比べる。
+Finally, compare the timing with the speech.

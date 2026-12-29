@@ -194,3 +194,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 地域イベントの自主制作デモ [MP4](community.mp4) · [日英字幕](community-bilingual.srt) · [英語字幕](community-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Caption review and travel interview / 字幕校正・旅行インタビュー
+
+- 字幕校正の手順を紹介する自主制作デモ [MP4](captionqc.mp4) · [日英字幕](captionqc-bilingual.srt)
+- 旅行インタビューの自主制作デモ [MP4](travelchat.mp4) · [日英字幕](travelchat-bilingual.srt) · [英語字幕](travelchat-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+この町で、最初にどこへ？
+Where did you go first in this town?
+
+2
+00:00:04,000 --> 00:00:07,900
+駅前の市場へ行きました。
+I went to the market by the station.
+
+3
+00:00:08,000 --> 00:00:11,900
+店の人に、祭りのことを聞きました。
+I asked a shopkeeper about the festival.
