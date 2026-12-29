@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+交換する商品をお持ちください。
+Bring the item you want to exchange.
+
+2
+00:00:04,000 --> 00:00:07,900
+受付で注文番号をお伝えください。
+Give your order number at the counter.
+
+3
+00:00:08,000 --> 00:00:11,900
+交換品を受け取ったら内容を確認します。
+Check the replacement when you receive it.

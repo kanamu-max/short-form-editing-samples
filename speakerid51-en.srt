@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Check where each new speaker begins.
+
+2
+00:00:04,000 --> 00:00:07,900
+Add speaker names where needed.
+
+3
+00:00:08,000 --> 00:00:11,900
+Check that names match the dialogue.

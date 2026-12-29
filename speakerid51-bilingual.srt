@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者が変わる位置を確認します。
+Check where each new speaker begins.
+
+2
+00:00:04,000 --> 00:00:07,900
+必要に応じて話者名を添えます。
+Add speaker names where needed.
+
+3
+00:00:08,000 --> 00:00:11,900
+名前と発話が一致するか確認します。
+Check that names match the dialogue.

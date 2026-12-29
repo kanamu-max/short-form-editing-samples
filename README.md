@@ -334,3 +334,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 受付案内の自主制作デモ [MP4](reception50.mp4) · [日英字幕](reception50-bilingual.srt)
 - 字幕納品の自主制作デモ [MP4](subtitlespec50.mp4) · [日英字幕](subtitlespec50-bilingual.srt) · [英語字幕](subtitlespec50-en.srt)
+
+## Exchanges and speaker labels / 商品交換・話者名表示
+
+- 商品交換の自主制作デモ [MP4](exchange51.mp4) · [日英字幕](exchange51-bilingual.srt)
+- 話者名表示の自主制作デモ [MP4](speakerid51.mp4) · [日英字幕](speakerid51-bilingual.srt) · [英語字幕](speakerid51-en.srt)
