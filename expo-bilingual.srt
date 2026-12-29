@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+会場に入ったら、案内図を見る。
+Check the map when you enter.
+
+2
+00:00:04,000 --> 00:00:07,900
+気になる展示で足を止める。
+Stop at the exhibits that catch your eye.
+
+3
+00:00:08,000 --> 00:00:11,900
+次の実演時間は、出口で確認。
+Check the next demo time at the exit.

@@ -75,3 +75,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 店舗案内の自主制作デモ [MP4](store.mp4) · [日英字幕](store-bilingual.srt) · [英語字幕](store-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Expo and product how-to / 展示会・製品の使い方
+
+- 展示会の自主制作デモ [MP4](expo.mp4) · [日英字幕](expo-bilingual.srt)
+- 製品の使い方の自主制作デモ [MP4](howto.mp4) · [日英字幕](howto-bilingual.srt) · [英語字幕](howto-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
