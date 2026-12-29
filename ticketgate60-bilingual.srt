@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+入場券を手元にご用意ください。
+Have your admission ticket ready.
+
+2
+00:00:04,000 --> 00:00:07,900
+入口で係員にご提示ください。
+Show it to staff at the entrance.
+
+3
+00:00:08,000 --> 00:00:11,900
+確認後は案内表示に沿ってお進みください。
+Follow the signs after your ticket is checked.

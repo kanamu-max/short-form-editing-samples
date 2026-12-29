@@ -379,3 +379,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - ロッカー案内の自主制作デモ [MP4](lockerguide59.mp4) · [日英字幕](lockerguide59-bilingual.srt)
 - 日英字幕の納品の自主制作デモ [MP4](dualtrack59.mp4) · [日英字幕](dualtrack59-bilingual.srt) · [英語字幕](dualtrack59-en.srt)
+
+## Ticket check and vertical video review / 入場券確認・縦型動画の確認
+
+- 入場券確認の自主制作デモ [MP4](ticketgate60.mp4) · [日英字幕](ticketgate60-bilingual.srt)
+- 縦型動画の確認の自主制作デモ [MP4](shortcheck60.mp4) · [日英字幕](shortcheck60-bilingual.srt) · [英語字幕](shortcheck60-en.srt)
