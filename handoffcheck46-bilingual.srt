@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+素材と台本をまとめます。
+Gather the footage and script.
+
+2
+00:00:04,000 --> 00:00:07,900
+使用する版を明記します。
+Label the version to use.
+
+3
+00:00:08,000 --> 00:00:11,900
+共有先で開けるか確認します。
+Check that the recipient can open the files.

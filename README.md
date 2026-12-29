@@ -309,3 +309,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 図書の貸出の自主制作デモ [MP4](library.mp4) · [日英字幕](library-bilingual.srt)
 - 初稿確認の自主制作デモ [MP4](draftcheck.mp4) · [日英字幕](draftcheck-bilingual.srt) · [英語字幕](draftcheck-en.srt)
+
+## Lending rules and project handoff / 貸出ルール・素材の引き渡し
+
+- 貸出ルールの自主制作デモ [MP4](lendingrules46.mp4) · [日英字幕](lendingrules46-bilingual.srt)
+- 素材引き渡しの自主制作デモ [MP4](handoffcheck46.mp4) · [日英字幕](handoffcheck46-bilingual.srt) · [英語字幕](handoffcheck46-en.srt)

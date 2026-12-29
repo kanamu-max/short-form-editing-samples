@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Gather the footage and script.
+
+2
+00:00:04,000 --> 00:00:07,900
+Label the version to use.
+
+3
+00:00:08,000 --> 00:00:11,900
+Check that the recipient can open the files.

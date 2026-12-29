@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+借りられる冊数を確認します。
+Check how many books you can borrow.
+
+2
+00:00:04,000 --> 00:00:07,900
+延長は返却期限の前に。
+Renew before the due date.
+
+3
+00:00:08,000 --> 00:00:11,900
+返却場所を確認します。
+Check where to return the books.
