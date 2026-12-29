@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+The check-in desk is at the front.
+
+2
+00:00:04,000 --> 00:00:07,900
+See the entrance sign for demo times.
+
+3
+00:00:08,000 --> 00:00:11,900
+Check the next date before you leave.

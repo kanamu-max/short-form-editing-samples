@@ -278,3 +278,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 来場前案内の自主制作デモ [MP4](previsit.mp4) · [日英字幕](previsit-bilingual.srt) · [英語字幕](previsit-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Product use cases and event guide / 製品の使い分け・催事案内
+
+- 製品の使い分けの自主制作デモ [MP4](usecases.mp4) · [日英字幕](usecases-bilingual.srt)
+- 催事案内の自主制作デモ [MP4](eventguide.mp4) · [日英字幕](eventguide-bilingual.srt) · [英語字幕](eventguide-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

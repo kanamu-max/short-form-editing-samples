@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付は、会場の正面です。
+The check-in desk is at the front.
+
+2
+00:00:04,000 --> 00:00:07,900
+実演の時間は、入口の案内板へ。
+See the entrance sign for demo times.
+
+3
+00:00:08,000 --> 00:00:11,900
+退出前に、次回の日程も確認。
+Check the next date before you leave.
