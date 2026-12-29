@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Find the breaks in the speech.
+
+2
+00:00:04,000 --> 00:00:07,900
+Split captions into readable units.
+
+3
+00:00:08,000 --> 00:00:11,900
+Check that adjacent captions do not overlap.

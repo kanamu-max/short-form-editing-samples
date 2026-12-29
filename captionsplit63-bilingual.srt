@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Find the breaks in the speech.
+
+2
+00:00:04,000 --> 00:00:07,900
+読みやすい単位で字幕を分けます。
+Split captions into readable units.
+
+3
+00:00:08,000 --> 00:00:11,900
+前後の字幕と重ならないか確認します。
+Check that adjacent captions do not overlap.

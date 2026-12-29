@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+お手続きに合う窓口をご確認ください。
+Check which desk handles your request.
+
+2
+00:00:04,000 --> 00:00:07,900
+案内番号の窓口へお進みください。
+Go to the desk with the listed number.
+
+3
+00:00:08,000 --> 00:00:11,900
+必要書類は窓口でご提示ください。
+Show the required documents at the desk.
