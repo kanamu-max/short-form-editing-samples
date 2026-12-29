@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付開始の時刻をご確認ください。
+Check when registration opens.
+
+2
+00:00:04,000 --> 00:00:07,900
+時間になったら受付へお進みください。
+Go to the desk when registration opens.
+
+3
+00:00:08,000 --> 00:00:11,900
+受付後に会場をご案内します。
+Staff will direct you after check-in.

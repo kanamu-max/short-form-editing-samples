@@ -389,3 +389,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 会場への道順の自主制作デモ [MP4](wayfinding61.mp4) · [日英字幕](wayfinding61-bilingual.srt)
 - 話者の交代の自主制作デモ [MP4](speakerturn61.mp4) · [日英字幕](speakerturn61-bilingual.srt) · [英語字幕](speakerturn61-en.srt)
+
+## Check-in time and caption feedback / 受付時刻・字幕修正の指示
+
+- 受付時刻の自主制作デモ [MP4](checkintime62.mp4) · [日英字幕](checkintime62-bilingual.srt)
+- 字幕修正の指示の自主制作デモ [MP4](captionnotes62.mp4) · [日英字幕](captionnotes62-bilingual.srt) · [英語字幕](captionnotes62-en.srt)

@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Select the caption that needs a change.
+
+2
+00:00:04,000 --> 00:00:07,900
+時刻と希望の表記を記録します。
+Note the timecode and preferred wording.
+
+3
+00:00:08,000 --> 00:00:11,900
+変更後の表示を確認します。
+Check the updated caption in the video.
