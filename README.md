@@ -131,3 +131,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 対談の自主制作デモ [MP4](dialogue.mp4) · [日英字幕](dialogue-bilingual.srt) · [英語字幕](dialogue-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Instructor and event recap / 講師紹介・イベント振り返り
+
+- 講師紹介の自主制作デモ [MP4](instructor.mp4) · [日英字幕](instructor-bilingual.srt)
+- イベント振り返りの自主制作デモ [MP4](recap.mp4) · [日英字幕](recap-bilingual.srt) · [英語字幕](recap-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

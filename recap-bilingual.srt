@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付から、会場がにぎわい始めました。
+The venue came to life as guests checked in.
+
+2
+00:00:04,000 --> 00:00:07,900
+実演では、来場者も一緒に体験。
+Visitors joined in during the live demo.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後は、次回の案内で締めくくりました。
+We ended by announcing the next event.

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+The venue came to life as guests checked in.
+
+2
+00:00:04,000 --> 00:00:07,900
+Visitors joined in during the live demo.
+
+3
+00:00:08,000 --> 00:00:11,900
+We ended by announcing the next event.
