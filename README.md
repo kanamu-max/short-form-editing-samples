@@ -314,3 +314,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 貸出ルールの自主制作デモ [MP4](lendingrules46.mp4) · [日英字幕](lendingrules46-bilingual.srt)
 - 素材引き渡しの自主制作デモ [MP4](handoffcheck46.mp4) · [日英字幕](handoffcheck46-bilingual.srt) · [英語字幕](handoffcheck46-en.srt)
+
+## Event queue and edit notes / イベントの入場待ち・編集指示
+
+- 入場待ちの自主制作デモ [MP4](eventqueue47.mp4) · [日英字幕](eventqueue47-bilingual.srt)
+- 編集指示の自主制作デモ [MP4](editnotes47.mp4) · [日英字幕](editnotes47-bilingual.srt) · [英語字幕](editnotes47-en.srt)

@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+修正の要点を短く書きます。
+Briefly describe each change.
+
+2
+00:00:04,000 --> 00:00:07,900
+対象の字幕と時刻を示します。
+Identify the caption and its timecode.
+
+3
+00:00:08,000 --> 00:00:11,900
+修正版で変更を確認します。
+Check the changes in the revised cut.

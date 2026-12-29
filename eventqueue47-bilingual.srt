@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付で整理券を受け取ります。
+Collect a ticket at reception.
+
+2
+00:00:04,000 --> 00:00:07,900
+番号が表示されるまでお待ちください。
+Wait for your number to appear.
+
+3
+00:00:08,000 --> 00:00:11,900
+番号が呼ばれたら入口へ。
+Go to the entrance when called.
