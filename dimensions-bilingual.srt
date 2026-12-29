@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+置く場所の幅を測ります。
+Measure the width of the space first.
+
+2
+00:00:04,000 --> 00:00:07,900
+高さは、ふたを開けた状態でも確認。
+Check the height with the lid open.
+
+3
+00:00:08,000 --> 00:00:11,900
+持ち運ぶときの寸法も、見ておきます。
+Look at its dimensions when packed, too.

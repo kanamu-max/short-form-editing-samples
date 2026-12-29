@@ -250,3 +250,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - アクセス案内の自主制作デモ [MP4](directions.mp4) · [日英字幕](directions-bilingual.srt) · [英語字幕](directions-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Product dimensions and gallery guide / 商品サイズ・ギャラリー案内
+
+- 商品サイズの自主制作デモ [MP4](dimensions.mp4) · [日英字幕](dimensions-bilingual.srt)
+- ギャラリー案内の自主制作デモ [MP4](gallery.mp4) · [日英字幕](gallery-bilingual.srt) · [英語字幕](gallery-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

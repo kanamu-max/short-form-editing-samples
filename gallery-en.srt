@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Check today’s exhibition at the entrance.
+
+2
+00:00:04,000 --> 00:00:07,900
+The series is displayed along the back wall.
+
+3
+00:00:08,000 --> 00:00:11,900
+Use the guide card to look up pieces that interest you.
