@@ -208,3 +208,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - サービス手順の自主制作デモ [MP4](serviceflow.mp4) · [日英字幕](serviceflow-bilingual.srt) · [英語字幕](serviceflow-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Case study and product specifications / 導入事例・商品仕様
+
+- 導入事例の自主制作デモ [MP4](casestudy.mp4) · [日英字幕](casestudy-bilingual.srt)
+- 商品仕様の自主制作デモ [MP4](specs.mp4) · [日英字幕](specs-bilingual.srt) · [英語字幕](specs-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

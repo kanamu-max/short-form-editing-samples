@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+最初は、毎回の準備に時間がかかりました。
+Setup used to take time every time.
+
+2
+00:00:04,000 --> 00:00:07,900
+使う道具を一か所にまとめました。
+We put the tools we needed in one place.
+
+3
+00:00:08,000 --> 00:00:11,900
+今は、始める前の手順が一定です。
+Now we follow the same steps before starting.
