@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+日本語と英語の字幕を用意します。
+Prepare Japanese and English captions.
+
+2
+00:00:04,000 --> 00:00:07,900
+両方の表示時刻を合わせます。
+Align the timing of both versions.
+
+3
+00:00:08,000 --> 00:00:11,900
+言語を明記して納品します。
+Label each language file before delivery.

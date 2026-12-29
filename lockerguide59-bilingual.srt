@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+空いているロッカーを選びます。
+Choose an available locker.
+
+2
+00:00:04,000 --> 00:00:07,900
+扉を閉めて番号を控えます。
+Close the door and note the number.
+
+3
+00:00:08,000 --> 00:00:11,900
+荷物は退館前にお受け取りください。
+Collect your belongings before leaving.

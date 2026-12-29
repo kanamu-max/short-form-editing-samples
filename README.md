@@ -374,3 +374,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 座席案内の自主制作デモ [MP4](seatguide58.mp4) · [日英字幕](seatguide58-bilingual.srt)
 - 字幕用語集の自主制作デモ [MP4](termsheet58.mp4) · [日英字幕](termsheet58-bilingual.srt) · [英語字幕](termsheet58-en.srt)
+
+## Lockers and bilingual caption delivery / ロッカー案内・日英字幕の納品
+
+- ロッカー案内の自主制作デモ [MP4](lockerguide59.mp4) · [日英字幕](lockerguide59-bilingual.srt)
+- 日英字幕の納品の自主制作デモ [MP4](dualtrack59.mp4) · [日英字幕](dualtrack59-bilingual.srt) · [英語字幕](dualtrack59-en.srt)
