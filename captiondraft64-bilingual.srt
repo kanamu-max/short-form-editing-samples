@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Compare the first caption draft with the audio.
+
+2
+00:00:04,000 --> 00:00:07,900
+聞き取りにくい箇所を記録します。
+Flag any unclear speech.
+
+3
+00:00:08,000 --> 00:00:11,900
+確認結果を字幕に反映します。
+Apply the confirmed wording to the captions.

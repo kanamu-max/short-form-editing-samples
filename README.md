@@ -399,3 +399,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 窓口案内の自主制作デモ [MP4](deskroute63.mp4) · [日英字幕](deskroute63-bilingual.srt)
 - 字幕の分割の自主制作デモ [MP4](captionsplit63.mp4) · [日英字幕](captionsplit63-bilingual.srt) · [英語字幕](captionsplit63-en.srt)
+
+## Return counter and caption draft / 返却窓口・字幕の初稿確認
+
+- 返却窓口の自主制作デモ [MP4](returnroute64.mp4) · [日英字幕](returnroute64-bilingual.srt)
+- 字幕の初稿確認の自主制作デモ [MP4](captiondraft64.mp4) · [日英字幕](captiondraft64-bilingual.srt) · [英語字幕](captiondraft64-en.srt)

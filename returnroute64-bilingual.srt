@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+返却場所を案内板でご確認ください。
+Check the sign for the return point.
+
+2
+00:00:04,000 --> 00:00:07,900
+返却口に品物をお持ちください。
+Bring the item to the return counter.
+
+3
+00:00:08,000 --> 00:00:11,900
+受付後に返却控えをお受け取りください。
+Collect your receipt after returning the item.
