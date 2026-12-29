@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+問い合わせから、利用を始める。
+Start by sending an inquiry.
+
+2
+00:00:04,000 --> 00:00:07,900
+希望に合わせて、内容を確認。
+Review the options that fit your needs.
+
+3
+00:00:08,000 --> 00:00:11,900
+決まった手順を、案内と一緒に受け取る。
+Get the agreed steps in a simple guide.
