@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Check the sign at the entrance.
+
+2
+00:00:04,000 --> 00:00:07,900
+Compare products as you browse each section.
+
+3
+00:00:08,000 --> 00:00:11,900
+Ask about reserving items before checkout.

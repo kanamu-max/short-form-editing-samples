@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付で、今日の材料を受け取る。
+Pick up your materials at check-in.
+
+2
+00:00:04,000 --> 00:00:07,900
+講師の手元を見てから、一緒に作る。
+Watch the instructor, then make your own.
+
+3
+00:00:08,000 --> 00:00:11,900
+できあがった作品は持ち帰れます。
+Take your finished piece home.

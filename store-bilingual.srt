@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+入口の案内を見て店内へ。
+Check the sign at the entrance.
+
+2
+00:00:04,000 --> 00:00:07,900
+売り場ごとに商品を見比べる。
+Compare products as you browse each section.
+
+3
+00:00:08,000 --> 00:00:11,900
+会計前に、取り置きの方法も確認。
+Ask about reserving items before checkout.

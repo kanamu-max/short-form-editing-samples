@@ -68,3 +68,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 会場案内の自主制作デモ [MP4](venue.mp4) · [日英字幕](venue-bilingual.srt) · [英語字幕](venue-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Workshop and store guide / ワークショップ・店舗案内
+
+- ワークショップの自主制作デモ [MP4](workshop.mp4) · [日英字幕](workshop-bilingual.srt)
+- 店舗案内の自主制作デモ [MP4](store.mp4) · [日英字幕](store-bilingual.srt) · [英語字幕](store-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
