@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付で入館証をお受け取りください。
+Collect your visitor badge at reception.
+
+2
+00:00:04,000 --> 00:00:07,900
+入館中は入館証を身に着けてください。
+Wear your badge during the visit.
+
+3
+00:00:08,000 --> 00:00:11,900
+お帰りの際は受付へご返却ください。
+Return it to reception before leaving.

@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Check the requested caption format.
+
+2
+00:00:04,000 --> 00:00:07,900
+字幕ファイルと動画の版を合わせます。
+Match the caption file to the video version.
+
+3
+00:00:08,000 --> 00:00:11,900
+提出前に読み込みを確認します。
+Verify that the captions load before delivery.

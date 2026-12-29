@@ -404,3 +404,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 返却窓口の自主制作デモ [MP4](returnroute64.mp4) · [日英字幕](returnroute64-bilingual.srt)
 - 字幕の初稿確認の自主制作デモ [MP4](captiondraft64.mp4) · [日英字幕](captiondraft64-bilingual.srt) · [英語字幕](captiondraft64-en.srt)
+
+## Visitor badges and caption formats / 入館証・字幕形式
+
+- 入館証の自主制作デモ [MP4](guestpass65.mp4) · [日英字幕](guestpass65-bilingual.srt)
+- 字幕形式の自主制作デモ [MP4](captionformat65.mp4) · [日英字幕](captionformat65-bilingual.srt) · [英語字幕](captionformat65-en.srt)
