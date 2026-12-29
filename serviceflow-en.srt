@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Start by choosing a time.
+
+2
+00:00:04,000 --> 00:00:07,900
+Follow the prompts to fill in the details.
+
+3
+00:00:08,000 --> 00:00:11,900
+Review your information on the final screen.

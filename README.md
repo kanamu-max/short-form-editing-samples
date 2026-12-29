@@ -201,3 +201,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 旅行インタビューの自主制作デモ [MP4](travelchat.mp4) · [日英字幕](travelchat-bilingual.srt) · [英語字幕](travelchat-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Event preview and service steps / イベント予告・サービス手順
+
+- イベント予告の自主制作デモ [MP4](eventpreview.mp4) · [日英字幕](eventpreview-bilingual.srt)
+- サービス手順の自主制作デモ [MP4](serviceflow.mp4) · [日英字幕](serviceflow-bilingual.srt) · [英語字幕](serviceflow-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
