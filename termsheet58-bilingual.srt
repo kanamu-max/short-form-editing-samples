@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+字幕用の用語集を用意します。
+Prepare a glossary for the captions.
+
+2
+00:00:04,000 --> 00:00:07,900
+製品名と略称を一覧にします。
+List product names and abbreviations.
+
+3
+00:00:08,000 --> 00:00:11,900
+表記を一覧と照合します。
+Check the captions against the glossary.

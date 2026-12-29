@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+チケットの座席番号を確認します。
+Check the seat number on your ticket.
+
+2
+00:00:04,000 --> 00:00:07,900
+通路の案内表示に従ってお進みください。
+Follow the aisle signs to your seat.
+
+3
+00:00:08,000 --> 00:00:11,900
+席が分からない場合は係員へ。
+Ask an usher if you need help.

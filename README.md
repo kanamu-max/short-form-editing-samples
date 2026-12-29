@@ -369,3 +369,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 申込窓口の自主制作デモ [MP4](signingdesk57.mp4) · [日英字幕](signingdesk57-bilingual.srt)
 - 字幕の余白の自主制作デモ [MP4](captionsafe57.mp4) · [日英字幕](captionsafe57-bilingual.srt) · [英語字幕](captionsafe57-en.srt)
+
+## Seating and terminology / 座席案内・字幕用語集
+
+- 座席案内の自主制作デモ [MP4](seatguide58.mp4) · [日英字幕](seatguide58-bilingual.srt)
+- 字幕用語集の自主制作デモ [MP4](termsheet58.mp4) · [日英字幕](termsheet58-bilingual.srt) · [英語字幕](termsheet58-en.srt)

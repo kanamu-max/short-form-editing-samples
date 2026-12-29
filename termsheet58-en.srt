@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Prepare a glossary for the captions.
+
+2
+00:00:04,000 --> 00:00:07,900
+List product names and abbreviations.
+
+3
+00:00:08,000 --> 00:00:11,900
+Check the captions against the glossary.
