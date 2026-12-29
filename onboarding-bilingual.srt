@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+まず、今日の流れを確認。
+Start with the plan for today.
+
+2
+00:00:04,000 --> 00:00:07,900
+実演を見てから、自分で試す。
+Watch the demo, then try it yourself.
+
+3
+00:00:08,000 --> 00:00:11,900
+疑問点はその場でメモ。
+Write down questions as they come up.

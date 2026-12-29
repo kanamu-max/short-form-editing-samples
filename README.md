@@ -19,3 +19,10 @@ These silent, self-produced demos show three ways to reframe horizontal source m
 - イベント告知の自主制作デモ [MP4](event.mp4) · [日英字幕](event-bilingual.srt) · [英語字幕](event-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Onboarding and exhibition / 研修案内・展示紹介
+
+- 研修案内の自主制作デモ [MP4](onboarding.mp4) · [日英字幕](onboarding-bilingual.srt)
+- 展示紹介の自主制作デモ [MP4](museum.mp4) · [日英字幕](museum-bilingual.srt) · [英語字幕](museum-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
