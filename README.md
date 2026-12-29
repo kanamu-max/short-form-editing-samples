@@ -329,3 +329,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 体験教室の自主制作デモ [MP4](workshop49.mp4) · [日英字幕](workshop49-bilingual.srt)
 - 固有名詞の表記確認の自主制作デモ [MP4](namecheck49.mp4) · [日英字幕](namecheck49-bilingual.srt) · [英語字幕](namecheck49-en.srt)
+
+## Reception and subtitle delivery / 受付案内・字幕納品
+
+- 受付案内の自主制作デモ [MP4](reception50.mp4) · [日英字幕](reception50-bilingual.srt)
+- 字幕納品の自主制作デモ [MP4](subtitlespec50.mp4) · [日英字幕](subtitlespec50-bilingual.srt) · [英語字幕](subtitlespec50-en.srt)

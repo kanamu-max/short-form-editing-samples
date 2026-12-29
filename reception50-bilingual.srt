@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付で予約名をお伝えください。
+Give your booking name at reception.
+
+2
+00:00:04,000 --> 00:00:07,900
+案内があるまでお待ちください。
+Please wait to be called.
+
+3
+00:00:08,000 --> 00:00:11,900
+終了後は受付へお戻りください。
+Return to reception when finished.

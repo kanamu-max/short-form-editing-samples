@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+字幕の言語を確認します。
+Check the subtitle language.
+
+2
+00:00:04,000 --> 00:00:07,900
+納品形式を指定に合わせます。
+Use the requested delivery format.
+
+3
+00:00:08,000 --> 00:00:11,900
+書き出した字幕を再確認します。
+Review the exported captions.
