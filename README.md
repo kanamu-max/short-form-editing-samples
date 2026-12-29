@@ -222,3 +222,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 社内オンボーディングの自主制作デモ [MP4](firstday.mp4) · [日英字幕](firstday-bilingual.srt) · [英語字幕](firstday-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Travel packing and handover / 旅行の持ち物・業務引き継ぎ
+
+- 旅行の持ち物の自主制作デモ [MP4](packing.mp4) · [日英字幕](packing-bilingual.srt)
+- 業務引き継ぎの自主制作デモ [MP4](handover.mp4) · [日英字幕](handover-bilingual.srt) · [英語字幕](handover-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

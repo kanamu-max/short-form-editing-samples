@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+まず、進んでいる作業を整理。
+Start by sorting the work in progress.
+
+2
+00:00:04,000 --> 00:00:07,900
+次に、判断が必要な点を共有。
+Share what still needs a decision.
+
+3
+00:00:08,000 --> 00:00:11,900
+最後に、次の担当と日付を確認。
+Confirm who takes over and when.
