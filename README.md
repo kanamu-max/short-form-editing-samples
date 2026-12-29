@@ -180,3 +180,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 製品組立の自主制作デモ [MP4](assembly.mp4) · [日英字幕](assembly-bilingual.srt) · [英語字幕](assembly-en.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Product FAQ and tour route / 製品FAQ・観光コース
+
+- 製品FAQの自主制作デモ [MP4](productfaq.mp4) · [日英字幕](productfaq-bilingual.srt)
+- 観光コースの自主制作デモ [MP4](tourroute.mp4) · [日英字幕](tourroute-bilingual.srt) · [英語字幕](tourroute-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

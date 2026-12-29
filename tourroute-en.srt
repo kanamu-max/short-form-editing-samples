@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+From the station, walk through the shopping street.
+
+2
+00:00:04,000 --> 00:00:07,900
+Follow the river to the lookout.
+
+3
+00:00:08,000 --> 00:00:11,900
+After a break, return by the path on the other side.

@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+駅から、商店街を抜けます。
+From the station, walk through the shopping street.
+
+2
+00:00:04,000 --> 00:00:07,900
+川沿いを進むと、展望台へ。
+Follow the river to the lookout.
+
+3
+00:00:08,000 --> 00:00:11,900
+休憩のあと、反対側の道で戻ります。
+After a break, return by the path on the other side.
