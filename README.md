@@ -61,3 +61,10 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 - 講座の自主制作デモ [MP4](lesson.mp4) · [日英字幕](lesson-bilingual.srt)
 
 Both videos are silent 12-second vertical cuts made from original horizontal graphics.
+
+## Recruitment and venue guide / 採用広報・会場案内
+
+- 採用広報の自主制作デモ [MP4](recruitment.mp4) · [日英字幕](recruitment-bilingual.srt)
+- 会場案内の自主制作デモ [MP4](venue.mp4) · [日英字幕](venue-bilingual.srt) · [英語字幕](venue-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.

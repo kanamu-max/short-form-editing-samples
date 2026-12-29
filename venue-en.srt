@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Check in when you arrive.
+
+2
+00:00:04,000 --> 00:00:07,900
+Explore the exhibits at your own pace.
+
+3
+00:00:08,000 --> 00:00:11,900
+Before you leave, check the next event date.
