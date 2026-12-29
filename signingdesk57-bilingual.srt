@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+受付で申込書をお受け取りください。
+Pick up a form at reception.
+
+2
+00:00:04,000 --> 00:00:07,900
+記入後は確認窓口へお進みください。
+Take the completed form to the check-in desk.
+
+3
+00:00:08,000 --> 00:00:11,900
+控えはお持ち帰りください。
+Keep your copy of the form.

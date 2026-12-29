@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+字幕を操作欄から離して配置します。
+Keep captions clear of interface controls.
+
+2
+00:00:04,000 --> 00:00:07,900
+人物の表情と重ならないよう調整します。
+Move captions away from faces.
+
+3
+00:00:08,000 --> 00:00:11,900
+投稿先に合わせて余白を確認します。
+Check the margins for the target platform.

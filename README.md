@@ -364,3 +364,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - クローク案内の自主制作デモ [MP4](coatcheck56.mp4) · [日英字幕](coatcheck56-bilingual.srt)
 - 字幕の改行の自主制作デモ [MP4](captionbreak56.mp4) · [日英字幕](captionbreak56-bilingual.srt) · [英語字幕](captionbreak56-en.srt)
+
+## Application desk and caption margins / 申込窓口・字幕の余白
+
+- 申込窓口の自主制作デモ [MP4](signingdesk57.mp4) · [日英字幕](signingdesk57-bilingual.srt)
+- 字幕の余白の自主制作デモ [MP4](captionsafe57.mp4) · [日英字幕](captionsafe57-bilingual.srt) · [英語字幕](captionsafe57-en.srt)

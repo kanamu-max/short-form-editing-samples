@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Keep captions clear of interface controls.
+
+2
+00:00:04,000 --> 00:00:07,900
+Move captions away from faces.
+
+3
+00:00:08,000 --> 00:00:11,900
+Check the margins for the target platform.
