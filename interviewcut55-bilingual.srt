@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+質問と回答の要点を選びます。
+Select the main question and answer.
+
+2
+00:00:04,000 --> 00:00:07,900
+話の意味が通る範囲で切り出します。
+Keep enough context for the clip to make sense.
+
+3
+00:00:08,000 --> 00:00:11,900
+短尺版の字幕を確認します。
+Review the captions in the short version.

@@ -354,3 +354,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 退場案内の自主制作デモ [MP4](venueexit54.mp4) · [日英字幕](venueexit54-bilingual.srt)
 - 書き出し確認の自主制作デモ [MP4](reviewexport54.mp4) · [日英字幕](reviewexport54-bilingual.srt) · [英語字幕](reviewexport54-en.srt)
+
+## Visit preparation and interview cuts / 来場準備・対談の切り抜き
+
+- 来場準備の自主制作デモ [MP4](visitprep55.mp4) · [日英字幕](visitprep55-bilingual.srt)
+- 対談の切り抜き工程の自主制作デモ [MP4](interviewcut55.mp4) · [日英字幕](interviewcut55-bilingual.srt) · [英語字幕](interviewcut55-en.srt)

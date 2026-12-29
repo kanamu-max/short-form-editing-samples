@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+来場前に予約日時を確認します。
+Check your booking date and time.
+
+2
+00:00:04,000 --> 00:00:07,900
+入口で予約画面をご提示ください。
+Show your booking at the entrance.
+
+3
+00:00:08,000 --> 00:00:11,900
+受付後は案内表示に沿ってお進みください。
+Follow the signs after check-in.
