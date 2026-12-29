@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+最初に総合受付へお越しください。
+Start at the main reception desk.
+
+2
+00:00:04,000 --> 00:00:07,900
+担当窓口の番号をご確認ください。
+Check the number of the relevant desk.
+
+3
+00:00:08,000 --> 00:00:11,900
+番号表示に沿ってお進みください。
+Follow the signs to that desk.

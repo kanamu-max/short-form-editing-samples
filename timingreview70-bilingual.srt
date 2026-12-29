@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Listen again to check where captions start.
+
+2
+00:00:04,000 --> 00:00:07,900
+カット点の前後で表示を確認します。
+Check caption timing around each cut.
+
+3
+00:00:08,000 --> 00:00:11,900
+読み終えられる長さに調整します。
+Allow enough time to finish reading.

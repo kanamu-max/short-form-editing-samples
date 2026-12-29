@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Listen again to check where captions start.
+
+2
+00:00:04,000 --> 00:00:07,900
+Check caption timing around each cut.
+
+3
+00:00:08,000 --> 00:00:11,900
+Allow enough time to finish reading.

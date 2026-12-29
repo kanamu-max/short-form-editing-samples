@@ -429,3 +429,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 団体入場の自主制作デモ [MP4](groupentry69.mp4) · [日英字幕](groupentry69-bilingual.srt)
 - 対談の引用の自主制作デモ [MP4](interviewquote69.mp4) · [日英字幕](interviewquote69-bilingual.srt) · [英語字幕](interviewquote69-en.srt)
+
+## Desk routing and caption timing review / 窓口への誘導・字幕タイミングの確認
+
+- 窓口への誘導の自主制作デモ [MP4](countertransfer70.mp4) · [日英字幕](countertransfer70-bilingual.srt)
+- 字幕タイミングの確認の自主制作デモ [MP4](timingreview70.mp4) · [日英字幕](timingreview70-bilingual.srt) · [英語字幕](timingreview70-en.srt)
