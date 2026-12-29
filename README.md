@@ -384,3 +384,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 入場券確認の自主制作デモ [MP4](ticketgate60.mp4) · [日英字幕](ticketgate60-bilingual.srt)
 - 縦型動画の確認の自主制作デモ [MP4](shortcheck60.mp4) · [日英字幕](shortcheck60-bilingual.srt) · [英語字幕](shortcheck60-en.srt)
+
+## Wayfinding and speaker changes / 会場への道順・話者の交代
+
+- 会場への道順の自主制作デモ [MP4](wayfinding61.mp4) · [日英字幕](wayfinding61-bilingual.srt)
+- 話者の交代の自主制作デモ [MP4](speakerturn61.mp4) · [日英字幕](speakerturn61-bilingual.srt) · [英語字幕](speakerturn61-en.srt)

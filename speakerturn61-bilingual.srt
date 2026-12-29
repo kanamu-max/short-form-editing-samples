@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+話者の交代で字幕を切り替えます。
+Switch captions when the speaker changes.
+
+2
+00:00:04,000 --> 00:00:07,900
+会話が重なる箇所を確認します。
+Check where the dialogue overlaps.
+
+3
+00:00:08,000 --> 00:00:11,900
+話者名と字幕の順番を見直します。
+Review speaker names and caption order.

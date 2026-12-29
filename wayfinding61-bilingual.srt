@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+案内板で会場名を確認します。
+Check the venue name on the sign.
+
+2
+00:00:04,000 --> 00:00:07,900
+表示された階へお進みください。
+Go to the floor shown on the sign.
+
+3
+00:00:08,000 --> 00:00:11,900
+入口で案内をご確認ください。
+Check the information at the entrance.
