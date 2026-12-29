@@ -12,3 +12,10 @@ These silent, self-produced demos show three ways to reframe horizontal source m
 
 [Services and rates / サービスと料金](https://gist.github.com/kanamu-max/48e37b3e4e1dba98cf1ff5313f13e576)
 
+
+## Product and event promotion / 商品紹介・イベント告知
+
+- 商品紹介の自主制作デモ [MP4](product.mp4) · [日英字幕](product-bilingual.srt)
+- イベント告知の自主制作デモ [MP4](event.mp4) · [日英字幕](event-bilingual.srt) · [英語字幕](event-en.srt)
+
+Both videos are silent 12-second vertical cuts made from original horizontal graphics.
