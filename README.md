@@ -359,3 +359,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 来場準備の自主制作デモ [MP4](visitprep55.mp4) · [日英字幕](visitprep55-bilingual.srt)
 - 対談の切り抜き工程の自主制作デモ [MP4](interviewcut55.mp4) · [日英字幕](interviewcut55-bilingual.srt) · [英語字幕](interviewcut55-en.srt)
+
+## Coat check and caption breaks / クローク案内・字幕の改行
+
+- クローク案内の自主制作デモ [MP4](coatcheck56.mp4) · [日英字幕](coatcheck56-bilingual.srt)
+- 字幕の改行の自主制作デモ [MP4](captionbreak56.mp4) · [日英字幕](captionbreak56-bilingual.srt) · [英語字幕](captionbreak56-en.srt)

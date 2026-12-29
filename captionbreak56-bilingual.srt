@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+長い字幕は意味の区切りで改行します。
+Break long captions at natural pauses.
+
+2
+00:00:04,000 --> 00:00:07,900
+名前や数字は途中で分けません。
+Keep names and numbers together.
+
+3
+00:00:08,000 --> 00:00:11,900
+改行後に画面幅を確認します。
+Check the line width after placing breaks.
