@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+Watch the whole first draft.
+
+2
+00:00:04,000 --> 00:00:07,900
+Add a timecode to each note.
+
+3
+00:00:08,000 --> 00:00:11,900
+Review the revised version.
