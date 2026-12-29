@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+入口で館内図を受け取ります。
+Pick up a map at the entrance.
+
+2
+00:00:04,000 --> 00:00:07,900
+展示室の順路を確認します。
+Check the route through the galleries.
+
+3
+00:00:08,000 --> 00:00:11,900
+出口で館内図を返却します。
+Return the map at the exit.

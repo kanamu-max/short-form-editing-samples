@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,900
+発話の始まりに字幕を合わせます。
+Align each caption to the start of speech.
+
+2
+00:00:04,000 --> 00:00:07,900
+長い文は意味ごとに分けます。
+Split long lines at natural breaks.
+
+3
+00:00:08,000 --> 00:00:11,900
+通して再生し、表示時間を確認します。
+Play it through to check the timing.

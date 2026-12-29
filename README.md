@@ -319,3 +319,8 @@ Both videos are silent 12-second vertical cuts made from original horizontal gra
 
 - 入場待ちの自主制作デモ [MP4](eventqueue47.mp4) · [日英字幕](eventqueue47-bilingual.srt)
 - 編集指示の自主制作デモ [MP4](editnotes47.mp4) · [日英字幕](editnotes47-bilingual.srt) · [英語字幕](editnotes47-en.srt)
+
+## Museum guide and caption timing / 館内案内・字幕同期
+
+- 館内案内の自主制作デモ [MP4](museumguide48.mp4) · [日英字幕](museumguide48-bilingual.srt)
+- 字幕同期の自主制作デモ [MP4](captionsync48.mp4) · [日英字幕](captionsync48-bilingual.srt) · [英語字幕](captionsync48-en.srt)
